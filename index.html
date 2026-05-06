@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Mindful Habit · Трекер привычек</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <h1>🌿 Habit Flow · Трекер привычек</h1>
+            <p>нажми на кружок любого дня · строй серию · маленькие шаги, большие изменения</p>
+        </div>
+
+        <div class="add-habit-card">
+            <input type="text" id="habitNameInput" class="add-input" placeholder="например: Утренняя медитация, Чтение 20 мин, Пить воду" autocomplete="off">
+            <button id="addHabitBtn" class="btn-primary">➕ Добавить привычку</button>
+            <button id="resetAllBtn" class="btn-secondary">⟳ Сбросить всё</button>
+        </div>
+
+        <div id="habitsContainer" class="habits-list">
+            <div class="empty-message">✨ Добавьте первую привычку — начните отслеживать сегодня ✨</div>
+        </div>
+        <footer>
+            💡 совет: нажмите на кружок любого дня, чтобы отметить/снять отметку · серия считается из последовательных дней (включая сегодня)
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
